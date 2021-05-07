@@ -16,8 +16,17 @@ IMPORTANT: json package must be imported to Python script.
 * JSON Objects are text enclosed in curly braces {}
 * Key/Value pairs: JSON writes text in a way that formats the data into key value pairs. 
 > * key names must be enclosed using double quotations ""
-> * values can be of the following types   
-  |_______| 
+> * values can be of the following types    
+
+  
+|Datatype    |Example|
+|:-----------:|:---------:|
+|string     |"example string"    |
+|number   | 65.4     |
+|JSON Object| {"key" : "internal object"}    |
+|array     | [{"obj1" : "exampVal1"}, {"obj2" : "exampVal2"}]|
+|boolean       | true / false      |
+|null | null | 
 
 
 
@@ -27,10 +36,22 @@ IMPORTANT: json package must be imported to Python script.
 
 ### Useful functions/methods
 * loads()
+> * converts a JSON string to a Python dictionary
 * dumps()
+> * converts a Python Object to JSON   
 
-
-
+  
+|Python Object| JSON Type|
+|:-----------:|:--------:|
+|dictionary|Object|
+|list| array|
+|tuple| array|
+|string| string|
+|int|Number|
+|float| Number|
+|True| true|
+|False| false|
+|None| null|
 
 
 
