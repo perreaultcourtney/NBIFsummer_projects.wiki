@@ -2,7 +2,7 @@
 This page provides a basic overview of JSON.  
 _\*\*Note: any specifics (such as functions) are in terms of Python\*\*_
 
-IMPORTANT: json package must be imported to Python script. 
+**IMPORTANT:** json package must be imported to Python script. 
 > _import json_  
 
 
@@ -35,11 +35,11 @@ IMPORTANT: json package must be imported to Python script.
 
 
 ### Useful functions/methods
-* loads()
+* loads(\<_jsonObject_\>)
 > * converts a JSON string to a Python dictionary
-* dumps()
-> * converts a Python Object to JSON   
-
+* dumps(\<_pythonObject_\>)
+> * converts a Python Object to JSON 
+> * convertible Python Objects:
   
 |Python Object| JSON Type|
 |:-----------:|:--------:|
@@ -47,12 +47,19 @@ IMPORTANT: json package must be imported to Python script.
 |list| array|
 |tuple| array|
 |string| string|
-|int|Number|
+|int| Number|
 |float| Number|
 |True| true|
 |False| false|
 |None| null|
 
+> * additional arguments for _dumps()_ 
+> > * indent = #
+> > * sort_keys = #
+> * _examples_
+> > x = {"keyName" : "valueName"}
+> > print(json.dumps(x))
+> > _output_ {"keyName" : "valueName"}
 
 
 ### References 
