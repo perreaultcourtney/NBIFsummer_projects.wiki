@@ -14,7 +14,7 @@
 
 * Likely will still require someone to run/activate it (like the current linkage) (how could we activate by a login or something) 
 * what about weekends (will there need a time buffer) 
-* if a time buffer is used will also have to check if 'report sent' is already set to 'yes' 
+* if a time buffer is used will also have to check if 'report sent' is already set to 'yes' (make sure buffer only checks past) 
 * what if it is run multiple times in a day (above check should resolve this issue) 
 * what about 'second' (this should probably be separate and then just have matching 'first report sent' and 'second report sent' custom fields)
 
