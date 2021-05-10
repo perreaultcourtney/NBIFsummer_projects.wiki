@@ -1,6 +1,6 @@
 # Method1:
 
-##### 1. Using API retrieve value stored in Custom Field 'First Status Report Due' (
+##### 1. Using API retrieve value stored in Custom Field 'First Status Report Due' 
 
 ##### 2. use _strptime()_ to convert string to datetime and assign value to _dueDate_
 
