@@ -1,6 +1,6 @@
-## Solution 1
+## Solution 1 : add feature to current linkage
 
-##### 1. Using API retrieve value stored in Custom Field 'First Status Report Due' 
+##### 1. Using API (linkage) retrieve value stored in Custom Field 'First Status Report Due' 
 
 ##### 2. use _strptime()_ to convert string to datetime and assign value to _dueDate_
 
