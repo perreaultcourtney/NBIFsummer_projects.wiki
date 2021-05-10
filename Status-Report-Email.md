@@ -1,4 +1,4 @@
-# Method1:
+# Idea1:
 
 ##### 1. Using API retrieve value stored in Custom Field 'First Status Report Due' 
 
