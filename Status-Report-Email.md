@@ -1,6 +1,6 @@
 # Method1:
 
-##### 1. Using API retrieve value stored in Custom Field 'First Status Report Due' (NOT-TO-SELF: remove 'First' so applies to any??)   
+##### 1. Using API retrieve value stored in Custom Field 'First Status Report Due' (
 
 ##### 2. use _strptime()_ to convert string to datetime and assign value to _dueDate_
 
@@ -16,6 +16,7 @@
 * what about weekends (will there need a time buffer) 
 * if a time buffer is used will also have to check if 'report sent' is already set to 'yes' 
 * what if it is run multiple times in a day (above check should resolve this issue) 
+* what about 'second' (this should probably be separate and then just have matching 'first report sent' and 'second report sent' custom fileds)
 
 
 
