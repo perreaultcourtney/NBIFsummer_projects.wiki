@@ -15,6 +15,8 @@
  
 ## Solution 2: Power Automate Cloud to Desktop (requires Premium) 
 
+**If I can somehow forward a single attachment to the desktop flow it might work**
+
 1. Check conditions of email:
 > subject includes 'decision'   
 > sender is 'researchservices@nbif.ca'
