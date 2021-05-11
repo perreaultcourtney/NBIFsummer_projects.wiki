@@ -24,5 +24,9 @@
 2. Trigger Desktop portion. Steps 2 -5.
 
 
+## Questions & Concerns
+* How important is it to have last name in file name? 
+
+
 
 \*\*\***Will each fund need a flow? Will each language need a flow? How to generalize conditions.**\*\*\*
