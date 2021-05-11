@@ -1,1 +1,26 @@
-## Solution 1 
+## Solution 1: Power Automate Desktop - manual run
+
+1. Check conditions of email:   
+> subject includes 'decision'  
+> sender is 'researchservices@nbif.ca'   
+
+2. Save attachment to specified folder. (Possibility of determining correct folder at this point)
+
+3. Read text from file (how to apply to all?) (can only be applied to a single file but can be a variable so somehow need to filter better before?)
+
+4. Parse the text to find reference number (reg. exp)
+
+5. Move file to corresponding folder. 
+
+ 
+## Solution 2: Power Automate Cloud to Desktop (requires Premium) 
+
+1. Check conditions of email:
+> subject includes 'decision'   
+> sender is 'researchservices@nbif.ca'
+
+2. Trigger Desktop portion.
+
+
+
+\*\*\***Will each fund need a flow? Will each language need a flow? How to generalize conditions.**\*\*\*
