@@ -19,7 +19,7 @@
 > subject includes 'decision'   
 > sender is 'researchservices@nbif.ca'
 
-2. Trigger Desktop portion.
+2. Trigger Desktop portion. Steps 2 -5.
 
 
 
