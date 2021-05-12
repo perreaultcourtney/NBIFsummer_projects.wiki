@@ -26,6 +26,9 @@
 
 ## Questions & Concerns
 * How important is it to have last name in file name? 
+* Conversion from Word to PDF can be done through Power Automate (1000 for 6 months before $$) 
+* How are applications saved + file created? 
+* If I could automate the saving and creating of files then the naming would be much easier and more consistent. 
 
 
 
