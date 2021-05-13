@@ -26,7 +26,14 @@
 > * Paid 
 > * Allocated  
 > * % Utilization
-> * Current balance  
+> * Current balance 
+#### Features  
+> * Deposit  
+> * Withdraw   
+> * Transfer  
+> * Archive 
+> * Move to Folder
+> * Move to Trash  
 
 #### **3. Transactions**: Records of any movement of money. 
 #### Fields
