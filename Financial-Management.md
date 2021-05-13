@@ -29,4 +29,17 @@
 > * Current balance  
 
 #### **3. Transactions**: Records of any movement of money. 
+#### Fields
+> * ID   
+> * Transaction Date 
+> * Payment Date  
+> * Description   
+> * Source (Program/Fund)   
+> * Administrator  
+> * Notes  
+> * Deposit ($$)   
+> * Withdrawal ($$)  
+> * Balance ($$)   
+#### Features
+> * Notes
 
