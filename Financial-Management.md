@@ -88,3 +88,4 @@
 #### Export Feature 
 > * allows to create an excel file with transactions
 > * could use filter to only export necessary ones (or just to organize them in separate files). 
+#### Automation for Payment Status set to paid. 
